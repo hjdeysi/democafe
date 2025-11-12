@@ -1,0 +1,286 @@
+/* ====================================================== */
+/* SECCIÓN: MENÚ SUPERIOR                                 */
+/* ====================================================== */
+.topheader {
+  position: fixed;              /* Fija el menú en la parte superior al hacer scroll */
+  background-color: white;      /* Color de fondo del menú */
+  width: 100%;                  /* Ocupa todo el ancho de la pantalla */
+  height: 80px;                 /* Altura fija del menú */
+  display: flex;                /* Activa el modelo flexible (flexbox) */
+  justify-content: space-between; /* Separa los elementos a los extremos */
+  align-items: center;          /* Centra verticalmente el contenido */
+  padding: 0 20px;              /* Espaciado interno a los lados (izq y der) */
+}
+
+.Menu-Horizontal {
+  list-style: none;             /* Quita los puntos de la lista */
+  display: flex;                /* Coloca los elementos uno al lado del otro */
+  justify-content: space-around;/* Distribuye los <li> de manera uniforme */
+  width: 100%;                  /* Ocupa todo el ancho disponible */
+}
+
+.Menu-Horizontal li a {
+  text-decoration: none;        /* Quita el subrayado de los enlaces */
+  color: blue;                  /* Color de texto azul */
+}
+
+/* Submenú (inicialmente oculto) */
+.Menu-Vertical {
+  padding: 0;                   /* Quita relleno interno */
+  position: absolute;           /* Permite posicionarlo debajo del padre */
+  display: none;                /* Oculto hasta que se pase el mouse */
+  width: 200px;                 /* Ancho del submenú */
+  list-style: none;             /* Sin viñetas */
+}
+
+/* Efecto hover: cambia color del texto cuando el mouse pasa por encima */
+.Menu-Horizontal li a:hover {
+  color: red;                   /* Cambia a rojo al pasar el cursor */
+  /* font-size: 20px;  Ejemplo desactivado (puede agrandar texto al pasar) */
+}
+
+/* Al pasar el mouse sobre un elemento padre, muestra el submenú */
+.Menu-Horizontal li:hover .Menu-Vertical {
+  display: block;               /* Muestra el submenú */
+}
+
+/* Estilo de los enlaces dentro del submenú */
+.Menu-Vertical li a {
+  display: block;               /* Ocupa todo el ancho del contenedor */
+  text-decoration: none;        /* Sin subrayado */
+  padding: 10px;                /* Espaciado interno */
+}
+
+/* ====================================================== */
+/* SECCIÓN: MENÚ PRINCIPAL (antes llamada "créditos")     */
+/* ====================================================== */
+.seccion-creditos {
+  padding: 60px 20px;           /* Espaciado superior e inferior + lateral */
+  background-color: white;      /* Fondo blanco */
+}
+
+.cont-gral-creditos {
+  display: flex;                /* Coloca texto e imagen en una fila */
+  justify-content: space-between; /* Deja espacio entre los dos bloques */
+  align-items: center;          /* Centra verticalmente los elementos */
+  max-width: 1200px;            /* Ancho máximo del contenedor */
+  margin: 0 auto;               /* Centra horizontalmente el bloque */
+  gap: 40px;                    /* Espacio entre columnas */
+}
+
+.cont-cred-texto {
+  flex: 1;                      /* Ocupa el mismo espacio que la imagen */
+}
+
+/* Título dentro del texto */
+.cont-cred-texto h2 {
+  color: blue;                  /* Color azul para el título */
+  margin-bottom: 15px;          /* Espaciado inferior */
+}
+
+/* Párrafos del texto */
+.cont-cred-texto p {
+  color: black;                 /* Texto en negro */
+  line-height: 1.6;             /* Espaciado entre líneas */
+}
+
+/* Contenedor de la imagen */
+.cont-cred-img {
+  flex: 1;                      /* Ocupa la mitad restante del ancho */
+}
+
+/* Imagen de la sección menú */
+.cont-cred-img img {
+  width: 100%;                  /* Imagen se adapta al ancho del contenedor */
+  max-width: 500px;             /* Límite máximo del tamaño */
+  border-radius: 10px;          /* Bordes redondeados */
+}
+
+/* ====================================================== */
+/* SECCIÓN: PRODUCTOS (similar estructura que créditos)   */
+/* ====================================================== */
+.seccion-productos {
+  padding: 60px 20px;           /* Espaciado interno */
+  background-color: white;      /* Fondo blanco */
+}
+
+.cont-gral-productos {
+  display: flex;                /* Dos columnas: texto y video */
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+.cont-seg-texto {
+  flex: 1;                      /* Ocupa mitad del ancho */
+}
+
+/* Estilo del título de la sección productos */
+.cont-seg-texto h2 {
+  color: blue;                  /* Color azul */
+  line-height: 1.6;             /* Altura de línea */
+}
+
+/* Botón dentro de la sección productos */
+.cont-seg-texto buttom {
+  margin-top: 20px;             /* Espacio arriba */
+  padding: 10px 20px;           /* Relleno interior */
+  background-color: orange;     /* Fondo naranja */
+  color: black;                 /* Texto negro */
+  border: none;                 /* Sin borde */
+  border-radius: 5px;           /* Bordes redondeados */
+  cursor: pointer;              /* Cursor tipo “mano” */
+}
+
+/* Contenedor del video */
+.cont-seg-video {
+  flex: 1;                      /* Ocupa la otra mitad */
+}
+
+/* Video responsive dentro del iframe */
+.cont-seg-video iframe {
+  width: 100%;                  /* Se adapta al ancho */
+  max-width: 500px;             /* Límite máximo de ancho */
+}
+
+/* ====================================================== */
+/* SECCIÓN: FORMULARIO DE RESERVAS                       */
+/* ====================================================== */
+.seccion-formulario {
+  background-color: #bceef3;    /* Fondo celeste claro */
+  padding: 40px;                /* Relleno interno */
+  border: 3px;                  /* (Incompleto: solo se declaró grosor) */
+  border-radius: 10px;          /* Bordes redondeados */
+  display: flex;                /* Centra horizontalmente */
+  justify-content: center;
+  margin-bottom: 40px;          /* Espacio debajo */
+}
+
+/* Contenedor general del formulario */
+.cont-gral-formulario {
+  background-color: beige;      /* Fondo color crema */
+  padding: 30px;                /* Espaciado interior */
+  border: 2px solid rgb(3, 3, 139); /* Borde azul oscuro */
+  border-radius: 8px;           /* Bordes redondeados */
+  margin-bottom: 30px;
+  width: 100%;                  /* Ocupa todo el ancho disponible */
+  max-width: 500px;             /* Máximo ancho de 500px */
+}
+
+/* Cada grupo de campo (input o select) */
+.campo {
+  background-color: #c4eced;    /* Fondo celeste claro */
+  padding: 15px;                /* Relleno interno */
+  border: 1.5px solid red;      /* Borde rojo */
+  border-radius: 5px;           /* Bordes redondeados */
+  margin-bottom: 15px;          /* Espacio entre campos */
+}
+
+/* Etiquetas del formulario */
+.formulario label {
+  display: block;               /* Cada etiqueta ocupa toda la línea */
+  font-weight: 600;             /* Negrita ligera */
+  margin-bottom: 8px;           /* Espacio debajo del texto */
+  color: #8421e0;               /* Morado */
+}
+
+/* Campos de texto y listas desplegables */
+.formulario input[type="text"],
+.formulario select {
+  width: 100%;                  /* Ancho completo */
+  padding: 8px;                 /* Relleno interno */
+  border: 1.5px solid #05056c;  /* Borde azul oscuro */
+  border-radius: 5px;           /* Bordes redondeados */
+  box-sizing: border-box;       /* Incluye el padding en el ancho total */
+}
+
+/* Listas de checkboxes o radios */
+.lista-checkbox,
+.lista-radio {
+  list-style: none;             /* Sin viñetas */
+  padding: 8px;                 /* Relleno */
+  border: 1px solid #0c8a0c;    /* Borde verde */
+  background-color: #63f0c1;    /* Fondo verde menta */
+  border-radius: 5px;           /* Bordes redondeados */
+}
+
+/* Botón de enviar formulario */
+.formulario button {
+  background-color: #f46a08;    /* Fondo naranja */
+  padding: 10px 20px;           /* Espaciado interior */
+  color: #05056c;               /* Texto azul oscuro */
+  border: 2px solid #05056c;    /* Borde del mismo color del texto */
+  border-radius: 5px;           /* Bordes redondeados */
+  cursor: pointer;              /* Cursor tipo “mano” */
+}
+
+/* ====================================================== */
+/* SECCIÓN: PIE DE PÁGINA (FOOTER)                        */
+/* ====================================================== */
+.seccion-footer {
+  background-color: #bdeede;    /* Fondo verde agua */
+  color: #05056c;               /* Texto azul oscuro */
+  padding: 40px 20px;           /* Espaciado interno */
+}
+
+.cont-gral-footer {
+  display: flex;                /* Tres columnas lado a lado */
+  justify-content: space-between;
+  align-items: flex-start;      /* Alinea arriba cada columna */
+  max-width: 1200px;
+  margin: 0 auto;               /* Centra el bloque */
+  gap: 40px;                    /* Espaciado entre columnas */
+}
+
+/* Columna 1: información */
+.footer-info {
+  flex: 1;                      /* Ocupa parte igual que las otras */
+  min-width: 250px;             /* Tamaño mínimo */
+}
+.footer-info h3 {
+  color: blue;
+  margin-bottom: 15px;
+}
+
+/* Columna 2: redes sociales */
+.footer-redes {
+  flex: 1;
+  min-width: 250px;
+}
+.footer-redes h3 {
+  color: blue;
+  margin-bottom: 15px;
+}
+
+/* Lista de redes sociales */
+.lista-redes {
+  list-style: none;             /* Sin puntos */
+  padding: 0;                   /* Corrige “o” por “0” */
+}
+.lista-redes li {
+  margin-bottom: 8px;           /* Espaciado entre enlaces */
+}
+.lista-redes li a {
+  text-decoration: none;        /* Sin subrayado */
+  color: #093435;               /* Verde oscuro */
+}
+
+/* ====================================================== */
+/* SECCIÓN: RESPONSIVE DESIGN (para pantallas pequeñas)   */
+/* ====================================================== */
+@media (max-width: 768px) {     /* Aplica solo cuando el ancho <= 768px */
+    .navbar {
+        flex-direction: column; /* Menú en columna (vertical) */
+        padding: 1rem;          /* Más espacio interior */
+    }
+
+    .Menu-Horizontal {
+        margin-top: 1rem;       /* Añade separación superior */
+    }
+
+    .cont-gral-productos {
+        grid-template-columns: 1fr; /* Coloca productos en una sola columna */
+    }
+}
